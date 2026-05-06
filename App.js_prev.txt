@@ -1,0 +1,2 @@
+﻿"const Student = ({ user }) => {\n  const [registry, setRegistry] = useState([]);\n  const [searchRegNo, setSearchRegNo] = useState('');\n  const [unlockedCard, setUnlockedCard] = useState(null);\n  const [statusMsg, setStatusMsg] = useState({ type: '', te
+<truncated 912 bytes>

@@ -1,0 +1,20 @@
+{
+  "name": "acadpro",
+  "version": "1.0.0",
+  "main": "index.js",
+ "scripts": {
+    "node": "cd blockchain && npx hardhat node",
+    "deploy": "wait-on http://127.0.0.1:8545 && cd blockchain && npx hardhat run scripts/deploy.js --network localhost",
+    "backend": "wait-on http://127.0.0.1:8545 && npm run deploy && cd backend && npx nodemon server.js",
+    "frontend": "cd frontend && npm start",
+    "dev": "concurrently -k -p \"[{name}]\" -n \"NODE,BACKEND,REACT\" -c \"cyan.bold,green.bold,magenta.bold\" \"npm run node\" \"npm run backend\" \"npm run frontend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "wait-on": "^8.0.5"
+  }
+}
